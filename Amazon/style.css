@@ -1,0 +1,71 @@
+body {
+    font-family: Arial;
+    margin: 0;
+    background: #643939;
+    color: #111;
+}
+
+header {
+    background: #111;
+    color: white;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    margin: 10px;
+    text-decoration: none;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+.banner {
+    position: relative;
+}
+
+.banner img {
+    width: 100%;
+}
+
+.overlay {
+    position: absolute;
+    top: 30%;
+    left: 10%;
+    color: white;
+}
+
+.features, .services, .team {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+}
+
+.card, .service-card, .team-card {
+    background: white;
+    padding: 20px;
+    border: 1px solid #ccc;
+    transition: 0.3s;
+}
+
+.card:hover, .service-card:hover {
+    transform: scale(1.05);
+}
+
+.highlight {
+    border: 2px solid black;
+}
+
+form {
+    padding: 20px;
+    background: white;
+    width: 300px;
+}
+
+.login-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
